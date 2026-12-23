@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Learning ML.vcxproj" Id="b138b487-3341-41ce-91da-78e3610c618c" />
+</Solution>
