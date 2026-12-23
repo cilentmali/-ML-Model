@@ -18,7 +18,26 @@ int main() {
             index++;
         }
     }
+    double weights[25] = {};  // Start all 25 weights at zero
 
+    // The three middle pixels of the top row
+    weights[1] = 1.0;
+    weights[2] = 1.0;
+    weights[3] = 1.0;
+
+    double bias = -2.0;
+    double sum = bias;
+
+    for (int i = 0; i < 25; i++) {
+        sum += inputs[i] * weights[i];
+    }
+
+    double output = sum;
+    if (output < 0.0) {
+        output = 0.0;
+    }
+
+    cout << "Neuron output = " << output << '\n';
     int label = 7;
 
     for (int row = 0; row < 5; row++) {
